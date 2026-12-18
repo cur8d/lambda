@@ -19,6 +19,6 @@ jobs:
           AWS_DEFAULT_REGION: us-east-1
       - name: Scan with SonarQube
         if: env.SONAR_TOKEN != ''
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
